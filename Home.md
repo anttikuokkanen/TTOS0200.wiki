@@ -3,4 +3,4 @@
 
 ## Kiuas
 
-![]([img]https://i.imgur.com/JKKJTiR.png[/img])
+![](https://i.imgur.com/JKKJTiR.png)
