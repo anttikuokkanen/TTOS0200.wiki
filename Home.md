@@ -1,3 +1,6 @@
-Welcome to the TTOS0200 wiki!
+#Lab02
 
 
+## Kiuas
+
+![]([img]https://i.imgur.com/JKKJTiR.png[/img])
